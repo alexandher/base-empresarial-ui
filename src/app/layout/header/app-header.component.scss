@@ -1,0 +1,37 @@
+.appHeader {
+  border: 1px solid var(--app-border-1);
+  border-radius: 1rem;
+  background: var(--app-surface-1);
+  backdrop-filter: blur(14px);
+}
+
+.appHeader__menuBtn {
+  display: none;
+}
+
+.appHeader__link {
+  text-decoration: none;
+  color: var(--app-text-700);
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.appHeader__link:hover {
+  background: rgba(2, 132, 199, 0.12);
+  color: var(--app-text-900);
+}
+
+.appHeader__avatar {
+  background: linear-gradient(135deg, var(--app-brand-600), var(--app-brand-800));
+}
+
+@media (max-width: 900px) {
+  .appHeader__menuBtn {
+    display: inline-flex;
+  }
+
+  .appHeader__link {
+    display: none;
+  }
+}

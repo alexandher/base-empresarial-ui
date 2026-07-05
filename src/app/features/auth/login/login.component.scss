@@ -1,0 +1,131 @@
+.authBg {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1200px 600px at 10% 10%, var(--app-bg-a), transparent 60%),
+    radial-gradient(900px 500px at 90% 20%, var(--app-bg-b), transparent 55%),
+    radial-gradient(800px 500px at 40% 110%, rgba(14, 116, 144, 0.12), transparent 55%),
+    linear-gradient(180deg, var(--app-surface-0), var(--app-bg-c));
+}
+
+.authBg__glow {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(50px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.authBg__glow--a {
+  width: 20rem;
+  height: 20rem;
+  left: -6rem;
+  top: -6rem;
+  background: rgba(2, 132, 199, 0.4);
+}
+
+.authBg__glow--b {
+  width: 22rem;
+  height: 22rem;
+  right: -7rem;
+  bottom: -7rem;
+  background: rgba(15, 118, 110, 0.38);
+}
+
+.authWrap {
+  width: min(28rem, 100%);
+  position: relative;
+}
+
+.authCard {
+  border-radius: 1.25rem;
+  border: 1px solid var(--app-border-2);
+  background: var(--app-surface-1);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 30px 80px var(--app-shadow-1);
+}
+
+.authCard__header {
+  padding: 1.25rem 1.25rem 0;
+}
+
+.authCard__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.authCard__mark {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.8rem;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: linear-gradient(135deg, var(--app-brand-600), var(--app-brand-800));
+}
+
+.authCard__title {
+  font-weight: 750;
+  font-size: 1.15rem;
+  color: var(--app-text-900);
+}
+
+.authCard__subtitle {
+  margin-top: 0.5rem;
+  color: var(--app-text-500);
+}
+
+.authForm {
+  display: grid;
+  gap: 1rem;
+  padding: 0.75rem 0.25rem 0.25rem;
+}
+
+.authField {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.authField__label {
+  font-weight: 650;
+  color: var(--app-text-700);
+}
+
+.authField__hint {
+  color: #b91c1c;
+  font-size: 0.85rem;
+}
+
+.authBtn {
+  width: 100%;
+  justify-content: center;
+}
+
+.authCard__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.authCard__metaText {
+  color: var(--app-text-500);
+  font-size: 0.9rem;
+}
+
+.authCard__metaLink {
+  color: var(--app-brand-700);
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.authCard__metaLink:hover {
+  text-decoration: underline;
+}

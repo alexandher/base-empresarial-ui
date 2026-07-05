@@ -1,0 +1,16 @@
+.appFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid var(--app-border-1);
+  border-radius: 1rem;
+  background: var(--app-surface-2);
+  backdrop-filter: blur(12px);
+}
+
+.appFooter__muted {
+  color: var(--app-text-500);
+  font-size: 0.9rem;
+}

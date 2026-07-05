@@ -1,0 +1,27 @@
+<div class="dash">
+  <p-card styleClass="dashCard">
+    <ng-template pTemplate="title">Base empresarial UI</ng-template>
+    <ng-template pTemplate="subtitle">Arquitectura modular, lazy-loading, JWT, interceptors, PrimeNG</ng-template>
+
+    <p-divider></p-divider>
+
+    <div class="dashCard__row">
+      <div class="dashCard__kpi">
+        <div class="dashCard__kpiLabel">Estado API</div>
+        <div class="dashCard__kpiValue">
+          <ng-container *ngIf="health$ | async as health; else noApi">
+            <p-tag severity="success" [value]="health.status || 'OK'"></p-tag>
+          </ng-container>
+          <ng-template #noApi>
+            <p-tag severity="warning" value="Sin respuesta"></p-tag>
+          </ng-template>
+        </div>
+      </div>
+
+      <div class="dashCard__note">
+        Empieza creando features en `src/app/features` y servicios en `src/app/core`.
+      </div>
+    </div>
+  </p-card>
+</div>
+

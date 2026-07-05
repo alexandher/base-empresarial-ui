@@ -1,0 +1,33 @@
+.appShell {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1rem;
+  min-height: 100vh;
+  padding: 1.125rem;
+}
+
+.appShell__body {
+  display: grid;
+  grid-template-columns: 18rem 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.appShell__content {
+  border: 1px solid var(--app-border-1);
+  border-radius: 1.25rem;
+  background: var(--app-surface-2);
+  backdrop-filter: blur(12px);
+  padding: 1.25rem;
+  min-height: calc(100vh - 2.25rem);
+}
+
+@media (max-width: 900px) {
+  .appShell {
+    padding: 0.85rem;
+  }
+
+  .appShell__body {
+    grid-template-columns: 1fr;
+  }
+}

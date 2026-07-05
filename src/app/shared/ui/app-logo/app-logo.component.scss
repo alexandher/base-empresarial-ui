@@ -1,0 +1,25 @@
+.appLogo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.appLogo__mark {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.65rem;
+  display: inline-grid;
+  place-items: center;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: white;
+  background: linear-gradient(135deg, var(--app-brand-600), var(--app-brand-800));
+  box-shadow: 0 10px 30px var(--app-shadow-1);
+}
+
+.appLogo__name {
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}

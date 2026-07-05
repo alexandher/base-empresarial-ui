@@ -1,0 +1,39 @@
+.dash {
+  display: grid;
+  gap: 1rem;
+}
+
+.dashCard {
+  border-radius: 1.25rem;
+}
+
+.dashCard__row {
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.dashCard__kpiLabel {
+  color: var(--app-text-500);
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.dashCard__kpiValue {
+  margin-top: 0.35rem;
+}
+
+.dashCard__note {
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: rgba(2, 132, 199, 0.08);
+  border: 1px solid rgba(2, 132, 199, 0.16);
+  color: var(--app-text-700);
+}
+
+@media (max-width: 900px) {
+  .dashCard__row {
+    grid-template-columns: 1fr;
+  }
+}

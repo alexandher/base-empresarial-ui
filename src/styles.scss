@@ -1,0 +1,73 @@
+@import 'primeng/resources/primeng.css';
+@import 'primeicons/primeicons.css';
+@import 'primeflex/primeflex.css';
+
+:root {
+  /* App design tokens (prefixed to avoid collisions with PrimeNG themes). */
+  --app-brand-50: #ecfeff;
+  --app-brand-100: #cffafe;
+  --app-brand-200: #a5f3fc;
+  --app-brand-300: #67e8f9;
+  --app-brand-400: #22d3ee;
+  --app-brand-500: #06b6d4;
+  --app-brand-600: #0891b2;
+  --app-brand-700: #0e7490;
+  --app-brand-800: #155e75;
+
+  --app-text-900: #0f172a;
+  --app-text-700: #334155;
+  --app-text-500: #64748b;
+
+  --app-surface-0: #f8fafc;
+  --app-surface-1: rgba(255, 255, 255, 0.72);
+  --app-surface-2: rgba(255, 255, 255, 0.62);
+  --app-border-1: rgba(15, 23, 42, 0.08);
+  --app-border-2: rgba(15, 23, 42, 0.12);
+  --app-shadow-1: rgba(2, 6, 23, 0.12);
+  --app-bg-a: rgba(2, 132, 199, 0.14);
+  --app-bg-b: rgba(15, 118, 110, 0.12);
+  --app-bg-c: rgba(241, 245, 249, 1);
+
+  /* Keep PrimeNG typography aligned with our app font. */
+  --font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+/* Keep base typography stable even when PrimeNG swaps themes. */
+:root {
+  font-family: var(--font-family);
+}
+
+html[data-theme='dark'] {
+  --app-text-900: #e2e8f0;
+  --app-text-700: #cbd5e1;
+  --app-text-500: #94a3b8;
+
+  --app-surface-0: #0b1220;
+  --app-surface-1: rgba(15, 23, 42, 0.72);
+  --app-surface-2: rgba(15, 23, 42, 0.62);
+  --app-border-1: rgba(148, 163, 184, 0.16);
+  --app-border-2: rgba(148, 163, 184, 0.22);
+  --app-shadow-1: rgba(0, 0, 0, 0.5);
+  --app-bg-a: rgba(2, 132, 199, 0.2);
+  --app-bg-b: rgba(15, 118, 110, 0.18);
+  --app-bg-c: rgba(2, 6, 23, 1);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--app-text-900);
+  font-family: var(--font-family);
+  background:
+    radial-gradient(900px 500px at 15% 0%, var(--app-bg-a), transparent 60%),
+    radial-gradient(900px 500px at 80% 10%, var(--app-bg-b), transparent 55%),
+    linear-gradient(180deg, var(--app-surface-0), var(--app-bg-c));
+}
+
+* {
+  box-sizing: border-box;
+}

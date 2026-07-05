@@ -1,0 +1,20 @@
+<!-- Mobile overlay -->
+<p-sidebar
+  [visible]="layout.mobileSidebarOpen()"
+  position="left"
+  [showCloseIcon]="true"
+  [dismissible]="true"
+  styleClass="appSidebar__overlay"
+  (onHide)="layout.closeMobileSidebar()"
+>
+  <div class="appSidebar__brand">Menu</div>
+  <p-panelMenu [model]="items()" styleClass="appSidebar__menu"></p-panelMenu>
+  <button type="button" pButton class="p-button-text appSidebar__logout" icon="pi pi-sign-out" label="Salir" (click)="logout()"></button>
+</p-sidebar>
+
+<!-- Desktop static sidebar -->
+<aside class="appSidebar">
+  <div class="appSidebar__brand">Navegacion</div>
+  <p-panelMenu [model]="items()" styleClass="appSidebar__menu"></p-panelMenu>
+</aside>
+

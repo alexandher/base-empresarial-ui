@@ -1,0 +1,39 @@
+.appSidebar {
+  border: 1px solid var(--app-border-1);
+  border-radius: 1.25rem;
+  background: var(--app-surface-2);
+  backdrop-filter: blur(12px);
+  padding: 1rem;
+  height: calc(100vh - 2.25rem);
+  position: sticky;
+  top: 1.125rem;
+}
+
+.appSidebar__brand {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--app-text-500);
+  margin-bottom: 0.75rem;
+}
+
+:host ::ng-deep .appSidebar__menu .p-panelmenu .p-panelmenu-header > a {
+  border-radius: 0.9rem;
+}
+
+.appSidebar__logout {
+  width: 100%;
+  justify-content: flex-start;
+  margin-top: 1rem;
+}
+
+.appSidebar__overlay {
+  width: min(92vw, 22rem);
+}
+
+@media (max-width: 900px) {
+  .appSidebar {
+    display: none;
+  }
+}

@@ -1,0 +1,53 @@
+<div class="authBg">
+  <div class="authBg__glow authBg__glow--a"></div>
+  <div class="authBg__glow authBg__glow--b"></div>
+
+  <div class="authWrap">
+    <p-card styleClass="authCard">
+      <ng-template pTemplate="header">
+        <div class="authCard__header">
+          <div class="authCard__brand">
+            <span class="authCard__mark">AM</span>
+            <span class="authCard__title">Misima</span>
+          </div>
+          <div class="authCard__subtitle">Sistema de seguimuiento de personal</div>
+        </div>
+      </ng-template>
+
+      <form class="authForm" [formGroup]="form" (ngSubmit)="submit()">
+        <label class="authField">
+          <span class="authField__label">Usuario</span>
+          <input pInputText formControlName="username" placeholder="usuario" autocomplete="username" />
+          <span class="authField__hint" *ngIf="form.controls.username.touched && form.controls.username.invalid">
+            Campo requerido
+          </span>
+        </label>
+
+        <label class="authField">
+          <span class="authField__label">Password</span>
+          <p-password
+            formControlName="password"
+            [feedback]="false"
+            [toggleMask]="true"
+            inputStyleClass="w-full"
+            placeholder="••••••••"
+            autocomplete="current-password"
+          ></p-password>
+          <span class="authField__hint" *ngIf="form.controls.password.touched && form.controls.password.invalid">
+            Minimo 6 caracteres
+          </span>
+        </label>
+
+        <button type="submit" pButton class="authBtn" label="Entrar" icon="pi pi-arrow-right" [loading]="isSubmitting"></button>
+      </form>
+
+      <p-divider></p-divider>
+
+      <div class="authCard__meta">
+        <span class="authCard__metaText">JWT + Interceptors + Guards</span>
+        <a class="authCard__metaLink" routerLink="/dashboard">Ir a Dashboard</a>
+      </div>
+    </p-card>
+  </div>
+</div>
+
